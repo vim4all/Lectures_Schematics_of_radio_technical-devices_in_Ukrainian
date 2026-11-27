@@ -19,6 +19,15 @@
 
 ---
 
+> [!NOTE]
+> **🇬🇧 In English: Analog Circuit Design of Radio Devices.** An interactive course on amplifier and op-amp circuit design in 14 Jupyter notebooks, taught in Ukrainian at Chernihiv Polytechnic National University by Bohdan Pakhaliuk, PhD.
+>
+> **Topics:** amplifier parameters, multistage amplifiers and feedback, common-emitter/base/collector stages, frequency compensation, Darlington and cascode stages, current sources and differential amplifiers, operational amplifier circuits (summing, integrating, instrumentation, precision rectifiers, log amplifiers, Schmitt triggers), active filters, sine-wave oscillators, multivibrators and monostables.
+>
+> **Inside:** formulas with derivations, schematics drawn with SchemDraw, SPICE simulation of real models (μA741, 2N3904, 555 timer, CMOS gates) in PySpice + ngspice compared with the formulas, and problems with answers.
+>
+> Open any notebook in your browser with the **Binder** or **Colab** badge above (nothing to install), or download the **PDF** versions from the [latest release](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/releases/latest). The notebooks are free to reuse under [CC BY 4.0](LICENSE).
+
 **Викладач:** Пахалюк Богдан Петрович, доктор філософії
 
 **Дисципліна:** Схемотехніка радіотехнічних пристроїв (14 тем, 3 частини — відповідно до трьох груп екзаменаційних питань)

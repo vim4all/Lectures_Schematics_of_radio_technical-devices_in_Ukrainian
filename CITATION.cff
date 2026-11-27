@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+type: software
+title: "Схемотехніка радіотехнічних пристроїв (Analog Circuit Design of Radio Devices)"
+abstract: "An interactive course on amplifier and op-amp circuit design in 14 Jupyter notebooks, in Ukrainian. Topics: amplifier parameters, multistage amplifiers and feedback, common-emitter/base/collector stages, frequency compensation, Darlington and cascode stages, current sources and differential amplifiers, operational amplifier circuits (summing, integrating, instrumentation, precision rectifiers, log amplifiers, Schmitt triggers), active filters, sine-wave oscillators, multivibrators and monostables."
+authors:
+  - family-names: Pakhaliuk
+    given-names: Bohdan
+    orcid: "https://orcid.org/0000-0002-2303-5084"
+    affiliation: "Chernihiv Polytechnic National University"
+version: v1.0.0
+date-released: "2026-10-12"
+license: CC-BY-4.0
+repository-code: "https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian"
+keywords:
+  - "analog circuits"
+  - "amplifiers"
+  - "operational amplifiers"
+  - "active filters"
+  - "oscillators"
+  - "SPICE"
+  - "Jupyter"
+  - "PySpice"
+  - "Ukrainian"
