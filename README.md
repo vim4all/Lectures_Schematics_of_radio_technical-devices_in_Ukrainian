@@ -9,6 +9,7 @@
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/HEAD)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian)
 [![PDF](https://img.shields.io/badge/PDF-завантажити-B31B1B?logo=adobeacrobatreader&logoColor=white)](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/releases/latest)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25606396.svg)](https://doi.org/10.5281/zenodo.25606396)
 [![Check notebooks](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/actions/workflows/notebooks.yml/badge.svg)](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/actions/workflows/notebooks.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white)
@@ -185,6 +186,34 @@ tools/regenerate_pdfs.py   експорт зошитів у PDF
 - [Електронні прилади та мікроелектроніка](https://github.com/vim4all/Lectures_Electronic_devices)
 - [MicroPython на ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32)
 - [Використання онлайн-інструментів на базі Python](https://github.com/vim4all/Jupyter_workshop): воркшоп з інструментів, на яких побудовано конспекти
+
+## 📝 Як цитувати
+
+Курс заархівовано в [Zenodo](https://doi.org/10.5281/zenodo.25606396) з DOI, тож на нього можна посилатися в статтях, методичних матеріалах і робочих програмах. DOI 10.5281/zenodo.25606396 завжди веде на найновішу версію.
+
+> Пахалюк Б. П. Схемотехніка радіотехнічних пристроїв : інтерактивний конспект лекцій. Чернігів : НУ «Чернігівська політехніка», 2026. Zenodo. DOI: [10.5281/zenodo.25606396](https://doi.org/10.5281/zenodo.25606396)
+
+**In English:**
+
+> Pakhaliuk, B. (2026). *Схемотехніка радіотехнічних пристроїв / Analog Circuit Design of Radio Devices: interactive Jupyter lecture notes (in Ukrainian)*. Zenodo. [https://doi.org/10.5281/zenodo.25606396](https://doi.org/10.5281/zenodo.25606396)
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{pakhaliuk2026analog,
+  author    = {Pakhaliuk, Bohdan},
+  title     = {Схемотехніка радіотехнічних пристроїв / Analog Circuit Design of Radio Devices: interactive Jupyter lecture notes (in Ukrainian)},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25606396},
+  url       = {https://doi.org/10.5281/zenodo.25606396}
+}
+```
+
+</details>
+
+Те саме посилання GitHub показує в меню **Cite this repository** праворуч (файл [`CITATION.cff`](CITATION.cff)).
 
 ## 📄 Ліцензія
 
