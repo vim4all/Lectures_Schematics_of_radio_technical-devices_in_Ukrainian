@@ -9,6 +9,7 @@
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/HEAD)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian)
 [![PDF](https://img.shields.io/badge/PDF-завантажити-B31B1B?logo=adobeacrobatreader&logoColor=white)](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/releases/latest)
+[![Відеолекції](https://img.shields.io/badge/Відеолекції-14-FF0000?logo=youtube&logoColor=white)](https://vim4all.github.io/video/schematics/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25606396.svg)](https://doi.org/10.5281/zenodo.25606396)
 [![Check notebooks](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/actions/workflows/notebooks.yml/badge.svg)](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/actions/workflows/notebooks.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
@@ -27,6 +28,8 @@
 >
 > **Inside:** formulas with derivations, schematics drawn with SchemDraw, SPICE simulation of real models (μA741, 2N3904, 555 timer, CMOS gates) in PySpice + ngspice compared with the formulas, and problems with answers.
 >
+> **Video:** [14 video lectures](https://vim4all.github.io/video/schematics/) in Ukrainian, with chapters.
+>
 > Open any notebook in your browser with the **Binder** or **Colab** badge above (nothing to install), or download the **PDF** versions from the [latest release](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian/releases/latest). The notebooks are free to reuse under [CC BY 4.0](LICENSE).
 
 **Викладач:** Пахалюк Богдан Петрович, доктор філософії
@@ -41,6 +44,7 @@
 
 Кожна тема — окремий Jupyter-зошит, який можна відкрити й виконати незалежно від інших. Розділи тем відповідають екзаменаційним питанням (номери вказано в таблиці змісту і на початку кожного розділу).
 
+- 🎬 **[Відеолекції](https://vim4all.github.io/video/schematics/)**: 14 відео з розділами, посилання є і в таблиці змісту нижче
 - 📖 **Теорія** з формулами, виведеннями і розрахунковими співвідношеннями
 - 🔌 **Схеми**, побудовані кодом у [SchemDraw](https://schemdraw.readthedocs.io/) з умовними позначеннями за ДСТУ (ОП — прямокутник ▷∞, логічні елементи — «&», «1»)
 - ⚙️ **Моделювання** у [PySpice](https://pyspice.fabrice-salvaire.fr/) + [ngspice](https://ngspice.sourceforge.io/) на реальних моделях: ОП μA741, транзистори 2N3904, таймер 555, КМОН-елементи
